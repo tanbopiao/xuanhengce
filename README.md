@@ -1,4 +1,7 @@
 # xuanhengce
+
+[中文](README.md) | English
+
 玄衡册·全链路审计溯源账本 | XUANHENGCE · ZONGYUAN-ROOT Daotong Component
 
 ## 命名映射（命名即种子）
